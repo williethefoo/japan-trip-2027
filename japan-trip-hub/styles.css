@@ -198,3 +198,10 @@ dialog .daterow input[type=date]{flex:1;width:100%;max-width:100%;min-width:0;bo
 .hero-icons .hi-btn{background:transparent;border:none;box-shadow:none;padding:0;min-height:0;width:30px;height:30px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:10px}
 .hero-icons.tight .hi-btn{width:24px;height:24px}
 details.flash{animation:hiFlash 1.1s ease-out}@keyframes hiFlash{0%{box-shadow:0 0 0 3px rgba(217,122,143,.65);background:#fff4f7}100%{box-shadow:none;background:transparent}}
+/* Tighter Agenda spacing + clickable Highlight card */
+.head h2{margin:4px 0}
+.hls .card.hl{margin:4px 0}
+.hl-btn{width:100%;border:0;border-radius:20px;text-align:left;background:var(--peach);color:var(--ink);font:inherit;cursor:pointer}
+.hl-btn .hl-text small{display:block;color:var(--mute)}
+.tabs{margin:2px 0;padding:0 2px}
+.tabs button{min-height:36px}
